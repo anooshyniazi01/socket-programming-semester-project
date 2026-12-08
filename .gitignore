@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+alerts_log.txt
+.vscode/
